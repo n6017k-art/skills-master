@@ -21,6 +21,6 @@ description: Write a Conventional Commits style git commit message from the stag
 ```
 feat(skills): add commit-message skill
 
-Gives Claude and Copilot a shared, repeatable way to draft
+Gives Claude a repeatable way to draft
 Conventional Commits messages from the staged diff.
 ```

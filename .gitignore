@@ -222,5 +222,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Local link for Claude Code (created by scripts/link-skills.*); real skills live in .agents/skills
-.claude/skills
+# Claude Code: personal, machine-specific settings (project .claude/settings.json IS committed)
+.claude/settings.local.json

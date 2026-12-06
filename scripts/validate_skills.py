@@ -1,4 +1,4 @@
-"""Validate every skill under .agents/skills/ against the Agent Skills format.
+"""Validate every skill under .claude/skills/ against the Agent Skills format.
 
 Usage: python scripts/validate_skills.py
 Exit code 0 = all good, 1 = problems found. Standard library only.
@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILLS_DIR = ROOT / ".agents" / "skills"
+SKILLS_DIR = ROOT / ".claude" / "skills"
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
